@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Feed</string>
+    <string name="post_feed">Post Feed</string>
+    <string name="like">Like</string>
+    <string name="comment">Comment</string>
+    <string name="add_comment">Add Comment</string>
+    <string name="write_comment">Write your comment…</string>
+    <string name="post">Post</string>
+    <string name="posting">Posting…</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading…</string>
+    <string name="post_image">Post image</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="days_left">%1$d Days left</string>
+</resources>
